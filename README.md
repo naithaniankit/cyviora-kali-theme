@@ -51,3 +51,5 @@ The installer backs up existing `/etc/skel` files and each existing user's `.zsh
 - The target system needs Kali XFCE, QTerminal, ZSH, and the named Kali theme assets installed.
 - The installer does not change Linux usernames, hostnames, shells, or passwords.
 - This release is intended for Kali Linux with XFCE and QTerminal. Test on a backup/non-production system first.
+
+UNBOLD OUTPUT CONTANT PAST TERMINAL - sed -i 's/^BoldIntense=true/BoldIntense=false/' ~/.config/qterminal.org/qterminal.ini
